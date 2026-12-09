@@ -31,3 +31,9 @@ npm run build
 ## Boundaries
 
 No authentication, timed exams, persistence across refresh, server-side grading or formal accessibility conformance claim. Client-side score is demonstration-only.
+
+## Hosting on GitHub Pages
+
+The included deployment workflow tests and builds the app with the repository-specific base path, then publishes the static output. Enable **GitHub Actions** under [Settings → Pages](https://github.com/SaurabhSahni31/accessible-assessment-studio/settings/pages), then manually run [Deploy to GitHub Pages](https://github.com/SaurabhSahni31/accessible-assessment-studio/actions/workflows/pages.yml) on `main`. Subsequent pushes to `main` redeploy automatically while Pages is enabled.
+
+Expected demo URL after successful deployment: https://saurabhsahni31.github.io/accessible-assessment-studio/
